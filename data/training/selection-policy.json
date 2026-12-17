@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
   "policyVersion": "rfdelta-online-policy-v1",
-  "trainedAtUtc": "2026-12-16T22:48:53.813Z",
-  "trainingThroughDate": "2026-12-16",
+  "trainedAtUtc": "2026-12-17T20:02:02.389Z",
+  "trainingThroughDate": "2026-12-17",
   "resolvedTradeCount": 44,
   "minimumTrainingSamples": 8,
   "active": true,
