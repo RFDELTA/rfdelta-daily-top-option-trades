@@ -44,7 +44,8 @@ export const publicEvents = new Set([
   "view", "pricing", "follow", "academy", "discovery", "guides", "game", "signal",
   "calculator_used", "scenario_shared", "equipment_compared", "brief", "assessment",
   "mission_start", "checkpoint", "sprint_start", "sprint_finish", "plan_selected", "training",
-  "manufacturer_specs", "experiment_used", "experiment_opened"
+  "manufacturer_specs", "experiment_used", "experiment_opened",
+  "sample_started", "sample_completed", "cloud_inquiry", "weekly_preview"
 ]);
 
 export function publicSite(origin: string) {
@@ -57,6 +58,7 @@ export function publicSite(origin: string) {
 export function publicPage(site: string, path: string): string | undefined {
   if (path === "/") return "/";
   if (site === "intelligence") {
+    if (["/weekly", "/academy/sample", "/sample-brief", "/fort-lauderdale-cloud-services"].includes(path)) return path;
     if (/^\/(signals|academy|pricing|contact|follow)$/.test(path)) return path;
     const signal = /^\/signals\/(\d{3})(?:-[a-z0-9-]+)?$/.exec(path);
     if (signal) return "/signals/" + signal[1];
