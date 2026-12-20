@@ -29,12 +29,22 @@ const guides = new Set([
   "dc-wire-size-voltage-drop-calculator",
   "mobile-internet-rv-remote-work",
   "door-to-door-travel-time",
-  "solar-charge-controller-sizing"
+  "solar-charge-controller-sizing",
+  "ev-charging-stop-time",
+  "road-trip-cost-per-person",
+  "ebike-battery-range",
+  "power-station-recharge-time",
+  "appliance-electricity-cost",
+  "outage-load-planner",
+  "file-transfer-time",
+  "camera-timelapse-storage",
+  "space-signal-delay"
 ]);
 export const publicEvents = new Set([
   "view", "pricing", "follow", "academy", "discovery", "guides", "game", "signal",
   "calculator_used", "scenario_shared", "equipment_compared", "brief", "assessment",
-  "mission_start", "checkpoint", "sprint_start", "sprint_finish", "plan_selected", "training"
+  "mission_start", "checkpoint", "sprint_start", "sprint_finish", "plan_selected", "training",
+  "manufacturer_specs", "experiment_used", "experiment_opened"
 ]);
 
 export function publicSite(origin: string) {
