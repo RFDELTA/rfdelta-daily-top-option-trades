@@ -45,7 +45,10 @@ export const publicEvents = new Set([
   "calculator_used", "scenario_shared", "equipment_compared", "brief", "assessment",
   "mission_start", "checkpoint", "sprint_start", "sprint_finish", "plan_selected", "training",
   "manufacturer_specs", "experiment_used", "experiment_opened",
-  "sample_started", "sample_completed", "cloud_inquiry", "weekly_preview"
+  "sample_started", "sample_completed", "cloud_inquiry", "weekly_preview",
+  "challenge_started", "challenge_finished", "challenge_shared", "weekly_cup",
+  "launch_planner", "launch_calendar", "space_plus_interest", "space_free_interest",
+  "assessment_completed", "assessment_export", "assessment_inquiry"
 ]);
 
 export function publicSite(origin: string) {
