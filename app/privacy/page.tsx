@@ -17,6 +17,7 @@ export default function PrivacyPage() {
         <div className="content-width legal-content">
           <p className="eyebrow">Publisher information</p>
           <h1>Privacy &amp; advertising</h1>
+        <p>RFDELTA counts visits and selected actions on public pages by site, page or section, day and referral channel. These counters use no tracking cookies or visitor IDs. They exclude form entries, calculator values and full referral URLs. You can opt out of these browser counters with Global Privacy Control or Do Not Track.</p>
           <p className="legal-updated">Last updated August 11, 2026</p>
 
           <section>

@@ -1,5 +1,5 @@
+import { PublicMetrics } from "../lib/PublicMetrics";
 import type { Metadata } from "next";
-import { Analytics } from "@vercel/analytics/react";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_ORIGIN } from "@/lib/site";
 import "./globals.css";
 
@@ -25,7 +25,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en">
       <body>
         {children}
-        <Analytics />
+        {process.env.VERCEL_ENV === "production" && <PublicMetrics />}
       </body>
     </html>
   );
