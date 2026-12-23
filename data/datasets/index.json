@@ -1,7 +1,16 @@
 {
   "schemaVersion": "1.0",
-  "latestRunId": "run-d7cdf67ec2dd2e72",
+  "latestRunId": "run-1e930f0529c998bf",
   "runs": [
+    {
+      "runId": "run-1e930f0529c998bf",
+      "reportDate": "2026-12-23",
+      "reportId": "rfdelta-options-2026-12-23-878b0650cf86",
+      "dataAsOfUtc": "2026-12-23T15:50:53.968Z",
+      "candidateCount": 13,
+      "selectedIdeaCount": 0,
+      "trainingSampleCount": 44
+    },
     {
       "runId": "run-d7cdf67ec2dd2e72",
       "reportDate": "2026-12-22",
